@@ -1,3 +1,4 @@
-Hello World
-CNU
-100
+a
+24930
+hello world
+h
